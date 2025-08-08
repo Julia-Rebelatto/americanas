@@ -1,0 +1,28 @@
+body{
+
+    background-color: red;
+}
+
+p{
+    text-align: justify;
+    text-indent:30px ;
+}
+
+img{
+    margin:auto;
+    display: block;
+}
+
+div{
+    height: 100%;
+    width: 50%;
+    background-color: white;
+    border: 3px solid black;
+    margin: auto;
+    display: block;
+    padding: 10px;
+}
+
+h2{
+    text-align: center;
+}
